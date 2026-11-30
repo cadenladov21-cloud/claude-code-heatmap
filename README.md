@@ -2,10 +2,24 @@
 
 Miss the old Claude Code home screen that showed every day you used it and your all-time token usage? This mod brings it back as a **Usage** panel that opens beside the chat.
 
+![The Usage panel in dark mode: eight stat tiles above a day-by-day heatmap](assets/overview-dark.png)
+
+<sub>Example data. Your panel shows your own usage.</sub>
+
 - **Overview:** Sessions, Messages, Total tokens, Active days, Current streak, Longest streak, Peak hour and Favorite model, plus a GitHub-style day heatmap (hover a square for that day's message count).
 - **Models:** messages and tokens per model, with a bar for each model's share.
 - **Ranges:** All, 30d and 7d, and a ↻ button to refresh.
 - A fun footnote: how many times *The Little Prince* your token count adds up to.
+
+## More examples
+
+| All time, light mode | Last 30 days |
+| --- | --- |
+| ![All-time heatmap in light mode](assets/overview-light.png) | ![Last 30 days highlighted, older days faded](assets/30d-light.png) |
+
+The **Models** tab breaks usage down by model:
+
+![The Models tab: messages, tokens and share per model](assets/models-dark.png)
 
 Everything is read from Claude Code's own session logs on your computer (`~/.claude/projects`). Nothing is sent anywhere. Total tokens counts input, output, cache writes and cache reads.
 
