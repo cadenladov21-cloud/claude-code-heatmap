@@ -1,0 +1,8 @@
+{
+  "name": "usage-home",
+  "version": "0.1.0",
+  "description": "Bring back the old Claude Code home-screen stats: a usage panel with a day heatmap, streaks, tokens, peak hour and favorite model from your local transcripts",
+  "author": { "name": "cadenladov21-cloud" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

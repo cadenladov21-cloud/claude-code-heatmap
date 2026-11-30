@@ -1,0 +1,6 @@
+{
+  "name": "claude-code-heatmap",
+  "owner": { "name": "cadenladov21-cloud" },
+  "description": "Bring back the old Claude Code token heatmap and usage stats",
+  "plugins": [{ "name": "usage-home", "source": "./" }]
+}
